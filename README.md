@@ -53,6 +53,9 @@ In any chat: *"connect to GuardStein"*. Claude will call `guardstein_connect` an
 | `guardstein_update_note` | Replace a note's content or title; refused if someone edited it since you read it |
 | `guardstein_upload_asset` | Upload a local file and get the markdown that links it (up to 4.5 MB) |
 | `guardstein_add_diagram` | Upload a local `.drawio.svg` / `.drawio.png` and link it into a note: under a heading, in place of an older version, or in a new note |
+| `guardstein_share_note` | Share a note read-only with ONE email address: a code goes to that inbox before the note shows, and the link expires (7 days default, 90 max). The link is returned once for you to send |
+| `guardstein_list_shares` | List a note's share links: recipient, expiry, opens, revoked |
+| `guardstein_revoke_share` | Revoke a share link at once; the access log stays |
 | `guardstein_disconnect` | Delete the stored token from this machine |
 
 ## Diagrams
